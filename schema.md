@@ -11,3 +11,52 @@
 | `session_token` | string | not null, indexed, unique  |
 | `created_at` | datetime | not null|   
 | `updated_at` | datetime | not null |   
+
+- index on `username. unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
+
+## `pins`
+
+| column name | data type | details |  
+|-------------|-----------|---------|
+|`id`|  integer |  not null, primary key |  
+| `title` | string |  not null | 
+| `media` | binary |  not null | 
+| `category` | string | not null, indexed, unique  |  
+| `description` | string |  |  
+| `author_id` | integer | not null, foreign key  |
+| `pinboard_id` | integer | not null, foreign key  |
+| `created_at` | datetime | not null|   
+| `updated_at` | datetime | not null | 
+
+- `author_id` references `users`
+- `pinboard_id` references `pinboards`
+
+## `pinboards`
+| column name | data type | details |  
+|-------------|-----------|---------|
+|`id`|  integer |  not null, primary key |  
+| `title` | string |  not null | 
+| `user_id` | integer |  not null, foreign key | 
+| `created_at` | datetime | not null|   
+| `updated_at` | datetime | not null | 
+- `user_id` references `users`
+
+## `follows`
+| column name | data type | details |  
+|-------------|-----------|---------|
+|`id`|  integer |  not null, primary key |  
+| `follwer_id` | integer |  not null, foreign key | 
+| `followee_id` | integer |  not null, foreign key | 
+| `created_at` | datetime | not null|   
+| `updated_at` | datetime | not null | 
+
+## `likes`
+| column name | data type | details |  
+|-------------|-----------|---------|
+|`id`|  integer |  not null, primary key |  
+| `liker_id` | integer |  not null, foreign key | 
+| `pin_id` | integer |  not null, foreign key | 
+| `created_at` | datetime | not null|   
+| `updated_at` | datetime | not null | 
