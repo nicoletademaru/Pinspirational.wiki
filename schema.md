@@ -41,6 +41,7 @@
 | `user_id` | integer |  not null, foreign key | 
 | `created_at` | datetime | not null|   
 | `updated_at` | datetime | not null | 
+
 - `user_id` references `users`
 
 ## `follows`
@@ -51,6 +52,8 @@
 | `followee_id` | integer |  not null, foreign key | 
 | `created_at` | datetime | not null|   
 | `updated_at` | datetime | not null | 
+- `follower_id` references `users`
+- `followee_id` references `users`
 
 ## `likes`
 | column name | data type | details |  
@@ -60,3 +63,6 @@
 | `pin_id` | integer |  not null, foreign key | 
 | `created_at` | datetime | not null|   
 | `updated_at` | datetime | not null | 
+
+- `liker_id` references `users`
+- `pin_id` references `pins`
