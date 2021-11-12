@@ -26,6 +26,6 @@ This project is a Pinterest clone, which is a social media platform designed to 
 - Users will be able to see all of their posts on their own personal pinboard
 - Users will also have access to a main Dashboard that includes the posts from the accounts they follow
 
-### 7. Comments (2 days)
-- Users will be able to add comments on their own posts and other posts
-- Users will be able to see comments on posts from other users
+### 7. likes (2 days)
+- Users will be able to like pins from other users
+- Users will be able to see their likes and the likes of other accounts 
