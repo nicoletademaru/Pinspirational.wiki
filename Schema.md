@@ -32,9 +32,9 @@
 | `created_at` | datetime | not null|   
 | `updated_at` | datetime | not null | 
 
-- index on `category, unique: true`
 - `author_id` references `users`
 - `pinboard_id` references `pinboards`
+- index on `category, unique: true`
 
 ## `pinboards`
 | column name | data type | details |  
@@ -46,6 +46,7 @@
 | `updated_at` | datetime | not null | 
 
 - `user_id` references `users`
+- index on `user_id`
 
 ## `follows`
 | column name | data type | details |  
@@ -58,6 +59,7 @@
 - `follower_id` references `users`
 - `followee_id` references `users`
 - index on `follower_id`
+- index on `followee_id`
 
 ## `likes`
 | column name | data type | details |  
