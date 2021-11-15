@@ -1,41 +1,60 @@
 ```javascript
 {
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        username: "johndoe1",
+        email: "johnny123@gmail.com,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        username: "marieberry1",
+        email: "mariedoe@yahoo.com,
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+    pins: {
+      1: {
+        id: 1,
+        title: "Best fall boots",   
+        media: "https://www.cuteshoes.com/photo/",
+        category: "Fashion",
+        description: "Find out what boot styles are in this fall and how to style them all.",
+        author_id: 2,
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+        id: 2,
+        title: "Easy Lasagna Recipe",   
+        media: "https://www.yummyfoods.com/photo/",
+        category: "Cooking",
+        description: "Quick and easy lasagna that the whole family will love!",
+        author_id: 1,
       }
     },
-    likes: {
+    pinboards: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           title: "Recipes",
+           user_id: 1
+        },
+        2: {
+           id: 2, 
+           title: "Outfit Ideas",
+           user_id: 2
         }
-    }
+    },
+    pinnings: {
+        1: {
+           id: 1, 
+           pin_id: 1,
+           pinboard_id: 2
+        },
+        2: {
+           id: 1, 
+           pin_id: 2,
+           pinboard_id: 1
+        }
+    },
   },
   ui: {
     loading: true/false,
@@ -43,7 +62,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    pinForm: ["Please fill out all required fields"],
+    pinboardForm: ["Title cannot be blank"]
   },
   session: { currentUserId: 25 }
 }
