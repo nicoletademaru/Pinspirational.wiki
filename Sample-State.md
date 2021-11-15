@@ -9,14 +9,14 @@
       },
       2: {
         id: 2,
-        username: "marieberry1",
-        email: "mariedoe@yahoo.com,
+        username: "maryberry1",
+        email: "marydoe@yahoo.com,
       }
     },
     pins: {
       1: {
         id: 1,
-        title: "Top 5 fall boots",   
+        title: "Fall boots",   
         media: "https://www.cuteshoes.com/photo/",
         category: "Fashion",
         description: "Find out what boot styles are in this fall and how to style them all.",
