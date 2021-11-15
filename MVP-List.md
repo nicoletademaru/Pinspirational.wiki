@@ -1,7 +1,5 @@
 [Back to Home page](https://github.com/nicoletademaru/Pinterest-FSP/wiki)
 
-# MVP List
-
 This project is a Pinterest clone, which is a social media platform designed to allow users to save and discover information on the internet using images and other media in the form of digital pinboards.
 
 ### 1. Hosting on Heroku (0.5 days)
