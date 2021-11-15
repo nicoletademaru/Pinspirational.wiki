@@ -1,10 +1,5 @@
 ```javascript
-{ State: {
-people: peeps,
-cat: cat,
-dog: dog
-}
-}
+{ State: { people: peeps, cat: cat, dog: dog} }
 
 
 ```
