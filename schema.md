@@ -32,6 +32,7 @@
 | `created_at` | datetime | not null|   
 | `updated_at` | datetime | not null | 
 
+- index on `category, unique: true`
 - `author_id` references `users`
 - `pinboard_id` references `pinboards`
 
