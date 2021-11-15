@@ -16,7 +16,7 @@
     pins: {
       1: {
         id: 1,
-        title: "Fall boots",   
+        title: "Top 5 fall boots",   
         media: "https://www.cuteshoes.com/photo/",
         category: "Fashion",
         description: "Find out what boot styles are in this fall and how to style them all.",
