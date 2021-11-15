@@ -57,6 +57,7 @@
 | `updated_at` | datetime | not null | 
 - `follower_id` references `users`
 - `followee_id` references `users`
+- index on `follower_id`
 
 ## `likes`
 | column name | data type | details |  
@@ -69,3 +70,19 @@
 
 - `liker_id` references `users`
 - `pin_id` references `pins`
+- index on `liker_id`
+- index on `pin_id`
+
+## `pinnings`
+| column name | data type | details |  
+|-------------|-----------|---------|
+|`id`|  integer |  not null, primary key |  
+| `pin_id` | integer |  not null, foreign key | 
+| `pinboard_id` | integer |  not null, foreign key | 
+| `created_at` | datetime | not null|   
+| `updated_at` | datetime | not null | 
+
+- `pin_id` references `pins`
+- `pinboard_id` references `pins`
+- index on `pin_id`
+- index on `pinboard_id`
