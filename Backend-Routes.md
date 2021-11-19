@@ -4,7 +4,7 @@
 * `GET /` `StaticPagesController#root`
 
 ## Users
-* `GET /api/users/:id` - display users information only
+* `GET /api/users/:id` - returns users information only
 * `POST /api/users` - create user
 * `PATCH /api/users/:id` - update user
 
@@ -13,15 +13,15 @@
 * `DELETE /api/session` - logout
 
 ## Pinboards 
-* `GET /api/pinboards` - displays all pinboards
-* `GET /api/pinboards/:id` - displays pinboard and associated pins
+* `GET /api/pinboards` - return all pinboards
+* `GET /api/pinboards/:id` - returns pinboard and associated pins
 * `POST /api/pinboards` - create a pinboard
 * `PATCH /api/pinboards/:id` - edit a pinboard
 * `DELETE /api/pinboards` - delete a pinboard
 
 ## Pins
-* `GET /api/pinboards` - displays all pins
-* `GET /api/pinboards/:id` - displays a pin
+* `GET /api/pinboards` - returns all pins
+* `GET /api/pinboards/:id` - returns a pin
 * `POST /api/pinboards` - create a pin
 * `PATCH /api/pinboards/:id` - edit a pin
 * `DELETE /api/pinboards` - delete a pin
