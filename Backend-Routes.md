@@ -27,5 +27,5 @@
 * `DELETE /api/pinboards` - delete a pin
 
 ## Follows
-* 'POST /api/users/:user_id/follows` - follow user
+* `POST /api/users/:user_id/follows` - follow user
 * `DELETE /api/follow/:id` - unfollow user
