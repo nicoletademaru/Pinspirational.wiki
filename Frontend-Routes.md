@@ -1,3 +1,5 @@
+[Back to Home page](https://github.com/nicoletademaru/Pinterest-FSP/wiki)
+
 * `/`
   * `Splash`
   * `Modal`
