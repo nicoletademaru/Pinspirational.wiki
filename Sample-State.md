@@ -20,7 +20,7 @@
         media: "https://www.cuteshoes.com/photo/",
         category: "Fashion",
         description: "Find out what boot styles are in this fall and how to style them all.",
-        author_id: 2,
+        authorId: 2,
       },
       2: {
         id: 2,
@@ -28,31 +28,31 @@
         media: "https://www.yummyfoods.com/photo/",
         category: "Cooking",
         description: "Quick and easy lasagna that the whole family will love!",
-        author_id: 1,
+        authorId: 1,
       }
     },
     pinboards: {
         1: {
            id: 1, 
            title: "Recipes",
-           user_id: 1
+           userId: 1
         },
         2: {
            id: 2, 
            title: "Outfit Ideas",
-           user_id: 2
+           userId: 2
         }
     },
     pinnings: {
         1: {
            id: 1, 
-           pin_id: 1,
-           pinboard_id: 2
+           pinId: 1,
+           pinboardId: 2
         },
         2: {
            id: 1, 
-           pin_id: 2,
-           pinboard_id: 1
+           pinId: 2,
+           pinboardId: 1
         }
     },
   },
