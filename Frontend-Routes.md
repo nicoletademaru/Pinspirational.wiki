@@ -5,11 +5,11 @@
   * `SignupForm`
 * `/feed`
   * `PinIndex`
-    * `PinIndexItem 
+    * `PinIndexItem`
 * `/users/:userId`
   * `ProfileComponent`
   * `PinboardIndex`  
-    * `PinboardIndexItem 
+    * `PinboardIndexItem`
   * `Modal`
   * `PinboardForm`
 * `/pinboards/:pinboardId`
@@ -19,6 +19,6 @@
 * `/pins/:pinId`
   * `PinShow`
   * `Modal`
-  * `PinEditForm
+  * `PinEditForm`
 * `/pins/new`
   * `PinForm`
