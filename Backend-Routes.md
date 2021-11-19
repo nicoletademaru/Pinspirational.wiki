@@ -12,7 +12,7 @@
 * `POST /api/sessions` - login
 * `DELETE /api/session` - logout
 
-##Pinboards 
+## Pinboards 
 * `GET /api/pinboards` - displays all pinboards
 * `GET /api/pinboards/:id` - displays pinboard and associated pins
 * `POST /api/pinboards` - create a pinboard
