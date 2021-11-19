@@ -8,4 +8,6 @@ Welcome to the Pinterest-FSP wiki!
 
 [Frontend Routes](https://github.com/nicoletademaru/Pinterest-FSP/wiki/Frontend-Routes)
 
+[Backend Routes](https://github.com/nicoletademaru/Pinterest-FSP/wiki/Backend-Routes)
+
 
