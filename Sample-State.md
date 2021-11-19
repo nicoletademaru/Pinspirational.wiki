@@ -6,11 +6,22 @@
         id: 1,
         username: "johndoe1",
         email: "johnny123@gmail.com,
+        followers: [2, 3],
+        following: [3]
       },
       2: {
         id: 2,
         username: "maryberry1",
         email: "marydoe@yahoo.com,
+        followers: [3],
+        following: [1],
+      },
+      3: {
+        id: 2,
+        username: "hannahbananna",
+        email: "hannahb@yahoo.com,
+        followers: [1],
+        following: [1, 2],
       }
     },
     pins: {
