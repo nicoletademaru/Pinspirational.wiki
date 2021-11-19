@@ -6,3 +6,6 @@ Welcome to the Pinterest-FSP wiki!
 
 [Sample State](https://github.com/nicoletademaru/Pinterest-FSP/wiki/Sample-State)
 
+[Frontend Routes](https://github.com/nicoletademaru/Pinterest-FSP/wiki/Frontend-Routes)
+
+
